@@ -6,11 +6,22 @@ Acervo open source, em português, de ferramentas para baixar mídias autorizada
 
 ## Recursos
 
-- Curadoria de 14 ferramentas, organizada por categorias.
+- 11 ferramentas: 6 downloaders por link e 5 ferramentas extras, organizadas por plataforma.
 - Busca por nome, plataforma e formato.
 - Favoritos e preferência de tema armazenados no navegador.
 - Guias de uso, fontes consultadas e avisos de segurança.
 - Interface responsiva em HTML, CSS e JavaScript, sem dependências de build.
+
+## Downloaders em destaque
+
+- YouTube: YTSave.
+- TikTok: SSSTik.
+- Pinterest: SSSPin.
+- Instagram: FastDL.
+- Reddit: RapidSave.
+- Várias redes: Cobalt.
+
+Conversores e bancos de mídia aparecem em uma seção separada.
 
 ## Rodar localmente
 
