@@ -1,0 +1,8 @@
+# Environment variables and local hosting state
+.env
+.env.*
+!.env.example
+.vercel/
+.openai/
+node_modules/
+.DS_Store

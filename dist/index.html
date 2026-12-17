@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Um acervo de atalhos para baixar, converter e guardar mídia.">
+  <meta name="theme-color" content="#f7f7f4">
+  <title>Atalho — Seu acervo de downloads</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="./" aria-label="Atalho, início"><span class="brand-mark"><span></span><span></span><span></span></span><span>atalho<span class="period">.</span></span></a>
+    <div class="sidebar-inside">
+      <div class="nav-caption">Biblioteca</div>
+      <nav id="nav" aria-label="Categorias">
+        <button class="navitem selected" data-filter="all"><span class="nav-icon">⌘</span>Todos os links<span class="nav-count" id="nav-count-all"></span></button>
+        <button class="navitem" data-filter="favorites"><span class="nav-icon">♡</span>Favoritos<span class="nav-count" id="nav-count-favorites"></span></button>
+        <div class="nav-divider"></div>
+        <div class="nav-caption">Categorias</div>
+        <button class="navitem" data-filter="youtube"><span class="nav-icon nav-youtube">▶</span>YouTube</button>
+        <button class="navitem" data-filter="tiktok"><span class="nav-icon">♪</span>TikTok</button>
+        <button class="navitem" data-filter="pinterest"><span class="nav-icon nav-pinterest">p</span>Pinterest</button>
+        <button class="navitem" data-filter="social"><span class="nav-icon">◎</span>Outras redes</button>
+        <button class="navitem" data-filter="convert"><span class="nav-icon">⤢</span>Conversão</button>
+        <button class="navitem" data-filter="library"><span class="nav-icon">▧</span>Bancos de mídia</button>
+      </nav>
+      <div class="nav-divider"></div>
+      <button class="navitem guide-nav" id="open-general"><span class="nav-icon">?</span>Como usar</button>
+    </div>
+    <div class="sidebar-foot">
+      <div class="foot-brand"><span class="green-dot"></span> Curadoria independente</div>
+      <span>Links revisados em dez/2026</span>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema"><span id="theme-icon">☾</span><span id="theme-text">Modo escuro</span></button>
+    </div>
+  </aside>
+  <main>
+    <header class="topbar">
+      <div class="mobile-brand"><span class="brand-mark"><span></span><span></span><span></span></span>atalho.</div>
+      <div class="breadcrumb"><span>Biblioteca</span><span>/</span><strong id="crumb">Todos os links</strong></div>
+      <button class="quiet-button" id="share-site"><span>↗</span> Compartilhar</button>
+      <button class="mobile-theme quiet-button" id="mobile-theme" aria-label="Alternar tema">☾</button>
+    </header>
+    <div class="content">
+      <section class="hero">
+        <div class="hero-heading">
+          <div class="eyebrow"><span class="green-dot"></span> ACERVO DE LINKS</div>
+          <h1>Um atalho para<br>o que você quer guardar<span class="period">.</span></h1>
+          <p>Encontre ferramentas para baixar vídeos, salvar imagens e converter arquivos — tudo em um só lugar.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="paper p3"><span></span><span></span></div><div class="paper p2"><span></span><span></span></div>
+          <div class="paper p1"><div class="download-graphic"><span>↓</span></div><div class="paper-line"></div><div class="paper-line short"></div></div>
+          <div class="art-shadow"></div>
+        </div>
+      </section>
+      <div class="search-wrap">
+        <div class="search-box"><span class="magnifier" aria-hidden="true"></span><input id="search" type="search" placeholder="Buscar por site, plataforma ou formato..." autocomplete="off" aria-label="Buscar ferramentas"><kbd id="shortcut">⌘ K</kbd></div>
+      </div>
+      <div class="chips" id="chips" aria-label="Filtrar plataformas"></div>
+      <section id="featured" aria-labelledby="featured-title">
+        <div class="section-heading"><h2 id="featured-title">Os mais úteis</h2><span class="meta">Comece por aqui</span></div>
+        <div class="featured-grid" id="featured-grid"></div>
+      </section>
+      <section class="results-section" aria-labelledby="results-title">
+        <div class="section-heading"><h2 id="results-title">Todos os links</h2><span class="meta" id="result-count" role="status"></span></div>
+        <div class="tool-list" id="tool-list"></div>
+        <div id="empty" class="empty" hidden><div class="empty-symbol">⌕</div><h3>Nenhum link encontrado</h3><p id="empty-text">Tente outro termo ou categoria.</p><button class="primary-button" id="reset">Ver todos os links</button></div>
+      </section>
+      <section class="usage-panel" id="usage">
+        <div><span class="small-label">GUIA RÁPIDO</span><h2>Do link ao arquivo.</h2><p>Para baixar mídia que você possui ou tem autorização para guardar, siga estas etapas.</p><button class="text-button" id="usage-more">Ver guia de uso <span>›</span></button></div>
+        <div class="usage-steps" aria-label="Fluxo ilustrado: copiar, colar e salvar">
+          <div class="mini-step"><div class="mini-icon copy-illustration"><i></i><i></i></div><strong>Copie</strong><span>o endereço</span></div>
+          <span class="flow-line"></span>
+          <div class="mini-step"><div class="mini-icon input-illustration"><i></i><i></i></div><strong>Cole</strong><span>na ferramenta</span></div>
+          <span class="flow-line"></span>
+          <div class="mini-step"><div class="mini-icon save-illustration">↓</div><strong>Salve</strong><span>o arquivo</span></div>
+        </div>
+      </section>
+      <footer><div><strong>atalho.</strong> <span>© 2026 VOID. Todos os direitos reservados.</span></div><p>Serviços externos podem mudar. Consulte os termos e respeite os direitos autorais. Nenhuma ferramenta é garantida como 100% segura.</p><button class="text-button" id="footer-guide">Critérios e segurança</button></footer>
+    </div>
+  </main>
+  <dialog id="guide-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button class="close-dialog" aria-label="Fechar" id="close-dialog">×</button>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
