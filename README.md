@@ -7,10 +7,10 @@ Acervo open source, em português, de ferramentas para baixar mídias autorizada
 ## Recursos
 
 - Prioridade a downloaders sem anúncios; filtro e indicação de publicidade declarada ou não verificada.
-- 11 ferramentas: 6 downloaders por link e 5 ferramentas extras, organizadas por plataforma.
+- 25 links: 6 downloaders por link e 19 ferramentas, bancos de mídia e extensões, organizados por categoria.
 - Busca por nome, plataforma e formato.
 - Favoritos e preferência de tema armazenados no navegador.
-- Guias de uso, fontes consultadas e avisos de segurança.
+- Guias de uso, fontes consultadas e dicas de segurança, com instalação por lojas oficiais de navegadores.
 - Interface responsiva em HTML, CSS e JavaScript, sem dependências de build.
 
 ## Downloaders em destaque
@@ -22,7 +22,18 @@ Acervo open source, em português, de ferramentas para baixar mídias autorizada
 - Instagram: FastDL.
 - Reddit: RapidSave.
 
-A ausência de anúncios dos demais downloaders não foi confirmada; eles permanecem como alternativas. Conversores e bancos de mídia aparecem em uma seção separada.
+A ausência de anúncios dos demais downloaders não foi confirmada; eles permanecem como alternativas. Conversores, PDFs, bancos de mídia, design e extensões aparecem em seções próprias.
+
+## Ferramentas extras e privacidade
+
+- **Decant e VERT:** conversores de arquivos de código aberto que declaram ausência de anúncios. Algumas conversões de vídeo do VERT podem exigir servidor.
+- **AudioMass e SVGOMG:** edição de áudio e otimização de SVG.
+- **BentoPDF e PairDrop:** edição de PDFs e transferência entre dispositivos.
+- **Openverse, Mixkit, Google Fonts e Lucide:** mídia, tipografia e ícones; respeite a licença de cada recurso.
+- **uBlock Origin, uBlock Origin Lite e AdGuard:** escolha somente um bloqueador adequado ao navegador, usando a loja indicada pelo projeto.
+- **VirusTotal:** consulta de reputação de URLs públicas; não envie dados privados, credenciais ou arquivos confidenciais.
+
+A ausência de publicidade declarada e o código aberto não são garantias de segurança. Extensões devem ser instaladas de fontes oficiais e ter permissões revisadas.
 
 ## Rodar localmente
 
