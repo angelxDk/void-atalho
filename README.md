@@ -6,6 +6,7 @@ Acervo open source, em português, de ferramentas para baixar mídias autorizada
 
 ## Recursos
 
+- Prioridade a downloaders sem anúncios; filtro e indicação de publicidade declarada ou não verificada.
 - 11 ferramentas: 6 downloaders por link e 5 ferramentas extras, organizadas por plataforma.
 - Busca por nome, plataforma e formato.
 - Favoritos e preferência de tema armazenados no navegador.
@@ -14,14 +15,14 @@ Acervo open source, em português, de ferramentas para baixar mídias autorizada
 
 ## Downloaders em destaque
 
+- **Cobalt** — primeira recomendação para várias redes. [Código aberto e declaração de ausência de anúncios, rastreadores e paywalls](https://github.com/imputnet/cobalt). [Plataformas compatíveis](https://github.com/imputnet/cobalt/blob/main/api/README.md).
 - YouTube: YTSave.
 - TikTok: SSSTik.
 - Pinterest: SSSPin.
 - Instagram: FastDL.
 - Reddit: RapidSave.
-- Várias redes: Cobalt.
 
-Conversores e bancos de mídia aparecem em uma seção separada.
+A ausência de anúncios dos demais downloaders não foi confirmada; eles permanecem como alternativas. Conversores e bancos de mídia aparecem em uma seção separada.
 
 ## Rodar localmente
 
